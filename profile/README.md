@@ -7,7 +7,9 @@
   </picture>
 </h1>
 
-**Reads like Scala. Compiles to native code. Needs no garbage collector.**
+Logo and logotype designed by [Gaba Ochalik](https://gabaochalik.pl) [@och.gabaochalik](https://instagram.com/och.gabaochalik)
+
+**Where does the hedgehog patter off to at night?**
 
 [Get started](https://jezlang.org/docs/start/first-program/) ·
 [Tour](https://jezlang.org/docs/start/tour/) ·
