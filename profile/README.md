@@ -9,10 +9,10 @@
 
 **Reads like Scala. Compiles to native code. Needs no garbage collector.**
 
-[Get started](https://jez-lang.github.io/jez/start/first-program/) ·
-[Tour](https://jez-lang.github.io/jez/start/tour/) ·
-[Documentation](https://jez-lang.github.io/jez/) ·
-[API](https://jez-lang.github.io/jez/api/jez/) ·
+[Get started](https://jezlang.org/docs/start/first-program/) ·
+[Tour](https://jezlang.org/docs/start/tour/) ·
+[Documentation](https://jezlang.org/docs/) ·
+[API](https://jezlang.org/docs/api/jez/) ·
 [Releases](https://github.com/jez-lang/jez/releases)
 
 </div>
@@ -57,14 +57,14 @@ skipped: 'far' is no number
 
 ## Try it
 
-Download the latest [release](https://github.com/jez-lang/jez/releases), unpack it, and put its folder `bin` on your `PATH`. jez runs on macOS and Linux, and needs Java 17 or newer and `clang`.
+jez runs on macOS and Linux, and on Windows as a preview. [Installers and packages](https://jezlang.org/docs/start/first-program/) bring all it needs, except `clang` in some cases, which that page explains.
 
 ```sh
 jez new hello && cd hello
 jez run
 ```
 
-**Editors:** [VS Code](https://marketplace.visualstudio.com/items?itemName=jez-lang.jez) · [IntelliJ IDEA](https://plugins.jetbrains.com/plugin/37955) · [Zed and others](https://jez-lang.github.io/jez/start/editors/)
+**Editors:** [VS Code](https://marketplace.visualstudio.com/items?itemName=jez-lang.jez) · [IntelliJ IDEA](https://plugins.jetbrains.com/plugin/37955) · [Zed and others](https://jezlang.org/docs/start/editors/)
 
 ## Find your way
 
@@ -73,6 +73,6 @@ jez run
 | [jez](https://github.com/jez-lang/jez) | The compiler, the library, the packages, the editor extensions and the documentation |
 | [index](https://github.com/jez-lang/index) | The names of packages, for `jez add`. Add yours with a pull request. |
 
-There are packages for [databases](https://jez-lang.github.io/jez/library/sql/), [Kafka and Pub/Sub](https://jez-lang.github.io/jez/packages/messages/), [Redis](https://jez-lang.github.io/jez/packages/redis/), [gRPC](https://jez-lang.github.io/jez/packages/grpc/), [S3](https://jez-lang.github.io/jez/packages/s3/) and [more](https://jez-lang.github.io/jez/packages/overview/).
+There are packages for [databases](https://jezlang.org/docs/library/sql/), [Kafka and Pub/Sub](https://jezlang.org/docs/packages/messages/), [Redis](https://jezlang.org/docs/packages/redis/), [gRPC](https://jezlang.org/docs/packages/grpc/), [S3](https://jezlang.org/docs/packages/s3/) and [more](https://jezlang.org/docs/packages/overview/).
 
-> jez is young and still changes between versions. [What works today](https://jez-lang.github.io/jez/start/status/) has the whole list. Questions, bug reports and ideas are welcome in the [issues](https://github.com/jez-lang/jez/issues), and [CONTRIBUTING.md](https://github.com/jez-lang/jez/blob/main/CONTRIBUTING.md) tells how to take part.
+> jez is young and still changes between versions. [What works today](https://jezlang.org/docs/start/status/) has the whole list. Questions, bug reports and ideas are welcome in the [issues](https://github.com/jez-lang/jez/issues), and [CONTRIBUTING.md](https://github.com/jez-lang/jez/blob/main/CONTRIBUTING.md) tells how to take part.
