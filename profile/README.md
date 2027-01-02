@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/jez-lang/jez/main/editors/vscode/icon.png" width="96" alt="The logo of jez">
-
-# jez
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jez-lang/.github/main/profile/jez-logotype-dark.svg">
+    <img src="https://raw.githubusercontent.com/jez-lang/.github/main/profile/jez-logotype-light.svg" alt="jez" width="160">
+  </picture>
+</h1>
 
 **Reads like Scala. Compiles to native code. Needs no garbage collector.**
 
